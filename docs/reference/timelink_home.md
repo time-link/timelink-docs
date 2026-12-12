@@ -126,6 +126,9 @@ In this case the structure is:
 
 These are directory structures used in the previous version of `timelink` known as `MHK`.
 
+An MHK home can be converted to a multi-project timelink home with
+`timelink migrate mhk` — see [migrating from MHK](../admin/migrating_from_mhk.md).
+
 It is basically a multi-project layout, where the toplevel directory sources contains the equivalent of projects.
 
 	├── app

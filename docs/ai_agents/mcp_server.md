@@ -46,7 +46,7 @@ MCP client), add a stdio server along these lines:
 
 ## The tools
 
-19 tools in four groups (names unprefixed; the server namespaces them
+20 tools in four groups (names unprefixed; the server namespaces them
 as `timelink` in clients):
 
 **Discovery**
@@ -57,6 +57,7 @@ as `timelink` in clients):
 | `list_databases` | databases of all projects, each annotated with its project |
 | `db_info` | contents of one database: row counts, entity classes, views, version |
 | `db_schema` | columns of a table/class/view; Kleio-group → ORM-class mapping |
+| `scan_mhk_home` | read-only inspection of a legacy MHK home — what a migration would do; see [migrating from MHK](../admin/migrating_from_mhk.md) |
 
 **Search** — `attribute_types` (which attribute types exist; the
 first step of every search), `attribute_values` (list a vocabulary
@@ -113,4 +114,5 @@ querying.
   resolve to an existing file raises, so typos cannot materialize
   empty databases.
 * Tokens are never returned by tools (`kleio_server_info` shows url,
-  version and health only).
+  version and health only); `scan_mhk_home` never returns password
+  material, only whether a password is set.
